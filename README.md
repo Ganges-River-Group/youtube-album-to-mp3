@@ -18,7 +18,7 @@ and square album art embedded — the same output shape as ytdlp.online's playli
 downloader, but local, scriptable and resumable.
 
 Runs on **Python 3**. Open source under the GNU GPL v3 (or later), maintained by
-[Kokka Corporation](https://kokkaco.com).
+[Kokka & Company](https://kokkaco.com).
 
 > **Use it responsibly.** Only download content you have the right to: your own
 > uploads, Creative Commons material, or where the rights holder permits it.
@@ -278,7 +278,7 @@ YouTube's Terms of Service in your jurisdiction.
 
 ## License
 
-Copyright (C) 2026 Kokka Corporation
+Copyright (C) 2026 Kokka & Company
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
 
