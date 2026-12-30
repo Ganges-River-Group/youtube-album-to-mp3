@@ -7,5 +7,5 @@ Brand assets copied from @kokka-company/design v1.6.2
   logos/social/og-image.png              -> social-preview.png
 Do not edit — re-copy from the design package to update.
 
-These files are trademarks of Kokka & Company and are NOT covered by the
+These files are trademarks of Kokka Corporation and are NOT covered by the
 GNU GPL that applies to the source code. See TRADEMARKS.md.

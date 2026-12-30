@@ -54,7 +54,7 @@ FALLBACK_TOKENS = """
 
 FALLBACK_LOGO = (
     '<span style="color:#FFFFFF;font-family:Georgia,serif;font-size:22px;'
-    'letter-spacing:0.1em">KOKKA &amp; COMPANY</span>'
+    'letter-spacing:0.1em">KOKKA CORPORATION</span>'
 )
 
 
@@ -192,7 +192,7 @@ def run_job(cfg):
 
 # -------------------------------------------------------------------- web app
 
-# The page markup lives in ui.html beside this file, so the Kokka & Company
+# The page markup lives in ui.html beside this file, so the Kokka Corporation
 # layout can be edited as HTML instead of as a Python string literal.
 TEMPLATE = Path(__file__).resolve().parent / "ui.html"
 

@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/lockup-compact-white.svg">
-    <img src="assets/lockup-compact-darker.svg" alt="Kokka & Company" width="240">
+    <img src="assets/lockup-compact-darker.svg" alt="Kokka Corporation" width="240">
   </picture>
 </p>
 
@@ -18,7 +18,7 @@ and square album art embedded — the same output shape as ytdlp.online's playli
 downloader, but local, scriptable and resumable.
 
 Runs on **Python 3**. Open source under the GNU GPL v3 (or later), maintained by
-[Kokka & Company](https://kokkaco.com).
+[Kokka Corporation](https://kokkaco.com).
 
 > **Use it responsibly.** Only download content you have the right to: your own
 > uploads, Creative Commons material, or where the rights holder permits it.
@@ -214,8 +214,8 @@ Several files at once is fine: `python3 mechenformat.py ~/Music/*.mp3`.
 
 ## Branding
 
-The GUI follows the Kokka & Company brand spec. The files in `assets/` are
-copied from Kokka & Company's design system, `@kokka-company/design` (a private
+The GUI follows the Kokka Corporation brand spec. The files in `assets/` are
+copied from Kokka Corporation's design system, `@kokka-company/design` (a private
 package). [`assets/SOURCE.txt`](./assets/SOURCE.txt) lists each one and the
 version it came from. They are inlined into the page at serve time, so the tool
 has no runtime dependency on the design system. If `assets/` goes missing it
@@ -278,7 +278,7 @@ YouTube's Terms of Service in your jurisdiction.
 
 ## License
 
-Copyright (C) 2026 Kokka & Company
+Copyright (C) 2026 Kokka Corporation
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
 
@@ -286,7 +286,7 @@ This program is distributed in the hope that it will be useful, but WITHOUT ANY 
 
 Versions up to and including commit `bd30503` were released under the MIT License.
 
-The Kokka & Company name and logos are trademarks and are not covered by the
+The Kokka Corporation name and logos are trademarks and are not covered by the
 license; see [TRADEMARKS.md](./TRADEMARKS.md).
 
 It depends on [yt-dlp](https://github.com/yt-dlp/yt-dlp) (Unlicense),
