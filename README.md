@@ -10,7 +10,7 @@
 <p align="center">
   <a href="./LICENSE"><img alt="License: GPL v3" src="https://img.shields.io/badge/license-GPL--3.0-365669"></a>
   <img alt="Python 3.9+" src="https://img.shields.io/badge/python-3.9%2B-365669">
-  <a href="https://github.com/Kokka-Company/youtube-album-to-mp3/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Kokka-Company/youtube-album-to-mp3/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/Ganges-River-Group/youtube-album-to-mp3/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Ganges-River-Group/youtube-album-to-mp3/actions/workflows/ci.yml/badge.svg"></a>
 </p>
 
 Downloads a YouTube playlist (or a single video) as MP3 files with full ID3 tags
@@ -55,7 +55,7 @@ Runs on **Python 3**. Open source under the GNU GPL v3 (or later), maintained by
 Requires **Python 3.9+** and `ffmpeg`.
 
 ```bash
-git clone https://github.com/Kokka-Company/youtube-album-to-mp3.git
+git clone https://github.com/Ganges-River-Group/youtube-album-to-mp3.git
 cd youtube-album-to-mp3
 pip3 install --user -r requirements.txt   # yt-dlp + mutagen
 sudo apt install ffmpeg                   # if you don't have it

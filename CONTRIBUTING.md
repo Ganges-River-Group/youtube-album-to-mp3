@@ -14,7 +14,7 @@ Thanks for helping. This is a small tool, and these rules keep it that way.
 ## Development setup
 
 ```bash
-git clone https://github.com/Kokka-Company/youtube-album-to-mp3.git
+git clone https://github.com/Ganges-River-Group/youtube-album-to-mp3.git
 cd youtube-album-to-mp3
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt

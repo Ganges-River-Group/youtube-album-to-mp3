@@ -9,7 +9,7 @@
     },
     {
       "heading": "Setup",
-      "body": "Requires Python 3.9 or later and ffmpeg. Clone github.com/Kokka-Company/youtube-album-to-mp3, then run: pip3 install --user -r requirements.txt. Install ffmpeg with your package manager (for example sudo apt install ffmpeg), or set FFMPEG_PATH to a specific build."
+      "body": "Requires Python 3.9 or later and ffmpeg. Clone github.com/Ganges-River-Group/youtube-album-to-mp3, then run: pip3 install --user -r requirements.txt. Install ffmpeg with your package manager (for example sudo apt install ffmpeg), or set FFMPEG_PATH to a specific build."
     },
     {
       "heading": "The GUI",
